@@ -14,17 +14,17 @@ class Magicien(Personnage):
         return self._mana
 
     def attaquer(self) -> int:
-        attaque = 12
+        Boule_feu = 12
+        Coup_baton = 2
         if self._mana >= 5 :
             self._mana -= 5
-            return attaque
+            return Boule_feu
         else :
-            return 0
+            return Coup_baton
 
     def boire_potion(self) -> None:
         self.boire_potion()
 
     def __str__(self) -> str:
         # Exemple : "Merlin (30/30 PV) [40 mana]"
-        return self._nom " ("self._pv "/" self._pv_max " ) ["self._mana" mana]"
-        pass
+        return f"{self._nom} ({self._pv}/{self._pv_max}) [{self._mana} mana]"
