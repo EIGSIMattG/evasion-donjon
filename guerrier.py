@@ -19,7 +19,7 @@ class Guerrier(Personnage):
         return self._force
 
     def subir_degats(self, degats: int) -> None:
-        super().subir_degats(min(0, degats-self._armure))
+        super().subir_degats(max(0, degats-self._armure))
 
     def __str__(self) -> str:
         return f"{self._nom} ({self._pv}/{self._pv_max}) [{self._armure} armures]"
