@@ -1,6 +1,6 @@
 # Journal d'utilisation de l'IA (prompt log) - L'Évasion du Donjon
 
-Binôme : Prénom NOM (A) - Prénom NOM (B)
+Binôme : Mattéo GRASSIOT (A) - Mattéo PETRAU (B)
 Outil(s) d'IA utilisé(s) : (ex. Copilot, Claude, ChatGPT... dans VS Code ou dans le navigateur)
 **AGENTS.md donné à l'IA (OBLIGATOIRE)** : comment ? (ex. lu automatiquement par Copilot / copié en CLAUDE.md /
 collé au début de chaque conversation ChatGPT)
