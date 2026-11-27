@@ -23,7 +23,7 @@ class Magicien(Personnage):
             return Coup_baton
 
     def boire_potion(self) -> None:
-        self.boire_potion()
+        self._mana = min(self._mana_max, self._mana+10)
 
     def __str__(self) -> str:
         # Exemple : "Merlin (30/30 PV) [40 mana]"
