@@ -33,8 +33,11 @@ class Labyrinthe:
                 if ligne.strip() != "":                          # on ignore les lignes vides
                     self._grille.append(list(ligne.rstrip("\n")))  # une ligne = une liste de caractères
         self._depart: tuple[int, int] = (0, 0)
-        # À COMPLÉTER : chercher la case DEPART ("H") dans la grille, mémoriser sa position
-        # dans self._depart, et la remplacer par un couloir (VIDE)
+        for l, ligne in enumerate(self._grille):
+            for c, symbole in enumerate(ligne):
+                if symbole == DEPART:
+                    self._depart = (l, c)
+                    self._grille[l][c] = VIDE   # le départ devient un couloir
 
     def get_depart(self) -> tuple[int, int]:
         return self._depart
@@ -68,3 +71,4 @@ class Labyrinthe:
         """Les cases voisines (nord, sud, ouest, est) qui ne sont pas des murs."""
         # À COMPLÉTER au jalon 2
         pass
+
